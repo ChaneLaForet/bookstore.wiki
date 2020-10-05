@@ -1,3 +1,4 @@
+## Steps
 1. Go to [project root]/.git/hooks
 2. Open ```pre-commit.sample``` and replace its contents with the following:
 ```sh
@@ -14,7 +15,7 @@ exit $RESULT
 ```
 3. Rename the ```pre-commit.sample``` file to ```pre-commit```.
 
-Result:
+## Result
 Every time you commit some work, the project tests will be run. If the tests fail, you will not be able to commit changes.
 
 
