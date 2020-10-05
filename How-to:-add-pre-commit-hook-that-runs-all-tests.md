@@ -20,7 +20,6 @@ Every time you commit some work, the project tests will be run. If the tests fai
 
 Example with failing test:
 ```sh
-julie@DESKTOP-BE4E31Q MINGW64 /c/labs/mprog/bookstore (feature/books)
 $ git commit -m "some commit"
 
 > Task :test FAILED
@@ -34,7 +33,7 @@ FAILURE: Build failed with an exception.
 
 * What went wrong:
 Execution failed for task ':test'.
-> There were failing tests. See the report at: file:///C:/labs/mprog/bookstore/build/reports/tests/test/index.html
+> There were failing tests. See the report at: [path]
 
 * Try:
 Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
@@ -47,7 +46,6 @@ BUILD FAILED in 2s
 
 Example with passing test:
 ```sh
-julie@DESKTOP-BE4E31Q MINGW64 /c/labs/mprog/bookstore (feature/books)
 $ git commit -m "some commit"
 
 BUILD SUCCESSFUL in 2s
