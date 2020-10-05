@@ -16,7 +16,7 @@ exit $RESULT
 3. Rename the ```pre-commit.sample``` file to ```pre-commit```.
 
 ## Result
-Every time you commit some work, the project tests will be run. If the tests fail, you will not be able to commit changes.
+Every time you try to commit some work, the project tests will be run. If the tests fail, you will not be able to commit.
 
 
 Example with failing test:
